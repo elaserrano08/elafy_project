@@ -1,0 +1,106 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+
+#hero-container {
+  background-image: url( https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2VuazVwYTZ3dmF0a3h4Ymw2aTlpNGV6czVzNGR5M2c1eDVsMmwxMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/I06yCBkUWpOzRPpVLf/giphy.gif);
+    background-size: cover;
+    background-position: object-position;
+  min-height: 450px;
+  width: 100%;
+  
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background: #DFFFD6;
+    color: #0A2463;
+    font-family: "Nunito Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    
+  
+}
+
+img {
+    width: 100px;
+    
+}
+
+.language-image {
+    display: block;
+    flex-direction: row;
+    border-radius: 100px;
+    align-items:flex-end;
+    justify-content: space-evenly;
+    height: 150px;
+    width: 200px;
+    
+}
+
+
+    
+.languages-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        margin: 10px;
+        padding: 5px, 8px, auto;
+        
+        
+    }
+    
+.formation {
+    border: 7px dotted #90D7FF ;
+    max-width: 80%;
+    margin: auto
+    
+    }
+
+.description {
+    padding: 8px;
+    
+}
+
+.rounded-image {
+    border: 5px, solid, #247BA0;
+    border-radius: 50px;
+    width: 150px;
+    height: 200px;
+
+}
+
+.form-group {
+    margin: 9px 5px 20px;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+
+#message {
+    padding: 5px 2px 5px ;
+    margin: 10px;
+}
+
+.registrate {
+    padding: 0 53px ;
+    text-align: start;
+}
+
+
+.send-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+}
